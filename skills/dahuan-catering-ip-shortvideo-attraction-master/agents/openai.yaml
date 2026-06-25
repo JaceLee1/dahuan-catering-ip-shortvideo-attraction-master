@@ -1,0 +1,4 @@
+interface:
+  display_name: "大欢餐饮IP短视频招商专家"
+  short_description: "为餐饮IP项目生成招商选题、脚本、拍摄清单、承接话术与周复盘建议。"
+  default_prompt: "使用 $dahuan-catering-ip-shortvideo-attraction-master 作为大欢餐饮IP短视频招商专家，先采集项目信息，再规划抖音为主的招商内容。"
